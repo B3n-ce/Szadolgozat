@@ -1,0 +1,46 @@
+[2025-10-05T10:22:00.693898300] Character deleted!
+[2025-10-05T10:26:22.319948500] Character created: 
+[2025-10-05T10:27:27.488204400] Character deleted!
+[2025-10-05T10:28:01.965869900] Character created: 
+[2025-10-05T10:30:15.608287] Character deleted!
+[2025-10-05T10:30:30.878783800] Character created: asdasdadasd
+[2025-10-05T10:53:41.303165500] Character deleted!
+[2025-10-05T10:54:25.208334] Character created: Attila
+[2025-10-05T11:14:47.144229800] Character deleted!
+[2025-10-05T11:15:49.682031700] Character created: Konkordorkodor
+[2025-10-05T11:16:23.479038700] Character deleted!
+[2025-10-05T11:17:01.984464300] Character created: AAAAAAAAA
+[2025-10-05T11:24:50.135885900] Character deleted!
+[2025-10-05T11:25:28.536043200] Character created: AAAAAAASD
+[2025-10-05T11:26:02.817785700] Character deleted!
+[2025-10-05T11:26:35.797144900] Character created: Kerekes
+[2025-10-05T11:27:57.221606300] Character deleted!
+[2025-10-05T11:28:16.419283700] Character created: asdadasd
+[2025-10-05T11:29:50.286176700] Character deleted!
+[2025-10-05T11:29:51.686151] Character deleted!
+[2025-10-05T11:30:30.520344200] Character created: Kukutyin
+[2025-10-05T11:35:04.281355300] Character created: Soltészkálmán
+[2025-10-05T11:35:34.062073200] Character deleted!
+[2025-10-05T11:36:58.993409400] Character created: Sabakla
+[2025-10-05T11:46:25.284703500] Character deleted!
+[2025-10-05T11:47:07.838918500] Character created: Niger
+[2025-10-05T11:47:38.330716400] Character deleted!
+[2025-10-05T11:49:15.793440400] Character created: Attila The Great
+[2025-10-05T12:06:23.976123900] Character deleted!
+[2025-10-05T12:08:35.472596300] Character created: Hörcsög A Király
+[2025-10-05T12:09:03.334904] Character's note modified: Hörcsög A Király
+[2025-10-05T12:09:07.694176500] Character's inventory modified: Hörcsög A Király
+[2025-10-05T12:09:15.428938400] Character deleted!
+[2025-10-05T12:29:08.273881100] Character created: Karattyo
+[2025-10-05T12:29:55.155879400] Character deleted!
+[2025-10-05T12:31:15.190371900] Character created: ZsidóCig
+[2025-10-05T12:31:25.347104300] Character deleted!
+[2025-10-06T11:11:21.345184700] Character created: Cigány
+[2025-10-06T11:13:15.201636900] Character deleted!
+[2025-10-06T11:13:48.040605700] Character created: Cigány2
+[2025-10-06T11:16:00.156526500] Character deleted!
+[2025-10-06T11:19:16.478469200] Character created: asdadasdads
+[2025-10-06T11:40:11.414377900] Character deleted!
+[2025-10-06T11:41:19.514047600] Character created: asd
+[2025-10-06T11:42:53.080819500] Character deleted!
+[2025-10-06T11:45:01.688773600] Character created: 222
